@@ -3,12 +3,13 @@ import { createHash } from 'node:crypto';
 import { access, readFile, readdir, stat } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { loadSiteContent, languageTags, ogLocales, revisedOn } from './site-content.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const read = (file) => readFile(path.join(root, file), 'utf8');
 const tokens = JSON.parse(await read('design-system/tokens.json'));
 const system = JSON.parse(await read('design-system/design-system.json'));
-const copy = JSON.parse(await read('content/home.json'));
+const { copy, product, metadata, guides } = await loadSiteContent(root);
 assert.equal(system.v, 3);
 assert.ok(system.title && system.createdOnFiles && system.lastChange);
 await access(path.join(root, 'design-system/README.md'));
@@ -52,7 +53,16 @@ for (const url of urls) {
   assert.ok(!url.endsWith('.html'));
   const file = htmlFor(parsed.pathname).replace(/^\//, '');
   const html = await read(file);
+  const locale = file.includes('/') ? file.split('/')[0] : 'en';
+  assert.ok(html.includes(`<html lang="${languageTags[locale]}"${locale === 'ar' ? ' dir="rtl"' : ''}>`), `${file}: language and direction`);
+  assert.equal((html.match(/<title>/g) || []).length, 1, `${file}: one title`);
+  const description = html.match(/<meta name="description" content="([^"]+)">/)?.[1];
+  assert.ok(description && description.length >= 30 && description.length <= 500, `${file}: meaningful search description`);
+  assert.ok(html.includes(`<meta property="og:description" content="${description}">`) && html.includes(`<meta name="twitter:description" content="${description}">`), `${file}: consistent social descriptions`);
+  assert.ok(html.includes(`<meta property="og:locale" content="${ogLocales[locale]}">`), `${file}: valid OG locale`);
+  assert.ok(!html.includes('ar_AR') && !html.includes('<meta name="keywords"'), `${file}: no stale locale or keyword stuffing`);
   assert.ok(html.includes(`<link rel="canonical" href="${url}">`), `${file}: canonical`);
+  assert.ok(html.includes('<meta name="robots" content="index,follow">'), `${file}: indexable HTML`);
   assert.equal((html.match(/<h1\b/g) || []).length, 1, `${file}: one h1`);
   assert.equal((html.match(/<main\b/g) || []).length, 1, `${file}: one main`);
   assert.ok(html.includes('id="content"'), `${file}: skip link target`);
@@ -60,7 +70,11 @@ for (const url of urls) {
   assert.equal(new Set(ids).size, ids.length, `${file}: duplicate ids`);
   assert.ok(!html.includes('lang-section"'), `${file}: inactive legacy language sections`);
   assert.ok(/<link rel="stylesheet" href="\/style\/site\.[0-9a-f]{12}\.css">/.test(html));
-  for (const match of html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)) JSON.parse(match[1]);
+  const jsonld = [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].map((match) => JSON.parse(match[1]));
+  assert.equal(jsonld.length, 1, `${file}: single managed JSON-LD graph`);
+  const graph = jsonld[0]['@graph'];
+  assert.ok(Array.isArray(graph) && graph.some((node) => node['@type'] === 'WebPage'), `${file}: page identity`);
+  assert.equal(new Set(graph.map((node) => node['@id'])).size, graph.length, `${file}: distinct graph identities`);
   for (const match of html.matchAll(/\b(?:href|src|value)="([^"]+)"/g)) {
     const reference = match[1].replaceAll('&amp;', '&');
     if (/^(mailto:|tel:|data:)/.test(reference)) continue;
@@ -85,7 +99,7 @@ for (const url of urls) {
 for (const locale of Object.keys(copy)) {
   const text = copy[locale];
   assert.equal(text.steps.length, 3);
-  assert.equal(text.faqs.length, 3);
+  assert.equal(text.faqs.length, 6);
   assert.equal(text.tabs.length, 3);
   const home = await read(locale === 'en' ? 'index.html' : `${locale}/index.html`);
   for (const scene of ['create', 'reveal', 'history']) {

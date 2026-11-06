@@ -1,0 +1,40 @@
+{
+  "hide-message-in-video": {
+    "title": "How to Hide Text in a QR Video | Secret Video Message",
+    "heading": "How to hide a message in a QR video",
+    "description": "Create a QR message video on iPhone, iPad or Mac: write text, edit the cover, choose portrait or landscape, and share the original file for the app to reveal.",
+    "lead": "Secret Video Message turns your text into QR frames in a video file. Create a cover, share the original video, and ask the recipient to import it in this app to read the note.",
+    "steps": ["Open Secret Video Message on iPhone, iPad or Mac and choose Hide a Message.", "Write the note, choose a scene style, and edit the cover title and subtitle.", "Select portrait or landscape and check the cover preview.", "Create the video, then save or export the original video file.", "Share the original file, preferably as a file or document, and tell the recipient to import it in Secret Video Message."],
+    "sections": [
+      ["What can you customize?", "Choose a scene for a quiet note, surprise, personal clue or small confession. Edit the cover title and subtitle and choose one video orientation per export. History keeps created and received videos for revisiting or sharing again."],
+      ["What does the recipient need?", "A compatible copy of Secret Video Message on iPhone, iPad or Mac. Playing the video in an ordinary player does not display the recovered text. This format is not a hosted link or an editable website QR code."],
+      ["Keep the original file", "Compression, trimming, filters and screen recording may damage the QR frames. Keep the exported original and avoid promising that any particular chat or social app will preserve it."],
+      ["Use it for a surprise, not access control", "Anyone with the video and a compatible app can reveal the note. There is no promised password gate, recipient identity check, timed unlock or self-destruct feature. Do not use message videos for passwords or financial information."]
+    ]
+  },
+  "reveal-hidden-message-video": {
+    "title": "Reveal Text from a QR Message Video | Secret Video Message",
+    "heading": "How to reveal text from a message video",
+    "description": "Import an original Secret Video Message file on iPhone, iPad or Mac to recover its text. Learn the Photos, Files and Share Sheet paths and common failure causes.",
+    "lead": "To recover the note, import a video created in Secret Video Message into a compatible copy of this app. It does not reveal hidden text from arbitrary videos or act as a general camera QR scanner.",
+    "steps": ["Save the original exported message video, not a screen recording or an edited copy.", "Open Secret Video Message and choose Reveal a Message.", "On iPhone or iPad, choose the video from Photos or Files. On Mac, choose a local video file.", "Wait while the app reads the QR frames and recovers the message.", "View or copy the recovered text and revisit received videos in History."],
+    "sections": [
+      ["Use the system Share Sheet", "In a supported app, select the message video and open the system Share Sheet to use the reveal extension. The available actions depend on the source app and device. If it is missing, enable the extension in the share options or save the file and import it in the main app."],
+      ["If the video cannot be read", "Ask the sender for the original exported file, preferably sent as a file or document. Compression, trimming, filters and screen recording can damage QR frames. The app reads its own message-video format, not arbitrary videos. Use a compatible app version; a failed decode does not prove that the original had no message."],
+      ["Can a normal video player reveal it?", "No. An ordinary player shows the video frames, not the recovered text. The recipient needs this app's reveal workflow. There is no scheduled unlock: someone who holds the file and a compatible app can reveal it at any time."]
+    ]
+  },
+  "private-video-message-app": {
+    "title": "QR Video Notes for Surprises and Clues | Secret Video Message",
+    "heading": "A QR video message app for surprises and clues",
+    "description": "Turn birthday hints, greetings and puzzle clues into QR message videos on iPhone, iPad or Mac. Share the original file and reveal it with Secret Video Message.",
+    "lead": "Secret Video Message gives a personal note a small reveal: write text, choose a cover and video format, share the original file, and have the recipient import it in this app. No app account is required.",
+    "sections": [
+      ["Birthday hints and greetings", "Turn a birthday line, a thank-you or a small celebration into a video note. Edit the cover title and subtitle so the outside fits the moment without exposing the recovered text as ordinary video captions."],
+      ["Puzzle and treasure-hunt clues", "Use a QR video note for the next clue in a game or creative project. Tell players that they need Secret Video Message to import and reveal the file; it is not a general-purpose camera scan."],
+      ["Inside jokes and personal notes", "Choose a scene and create a portrait or landscape video. Keep created and received notes in History to revisit or share again. Anyone with the file and a compatible app can read it, so choose the recipient carefully."],
+      ["What private does and does not mean", "Hidden text is not a guarantee of confidentiality or access control. This is not a secure messenger, password-protected vault, timed-release service or self-destructing message system. Use an appropriate secure channel for sensitive information."],
+      ["Send an intact original", "The QR frames carry the message. Compression, trimming, filters or screen recording can make it unreadable. Share the original exported file and do not assume that every chat app preserves it unchanged."]
+    ]
+  }
+}

@@ -1,0 +1,162 @@
+{
+  "en": {
+    "title": "Turn a note into", "accent": "a QR video.",
+    "summary": "Secret Video Message turns text into QR videos on iPhone, iPad and Mac. Share the original file; the recipient imports it in this app to reveal your note.",
+    "featuresTitle": "Create, share, and reveal a message video",
+    "helpSummary": "Learn how to create QR videos, customize covers and import original files on iPhone, iPad and Mac. Find Share Sheet help and decoding troubleshooting.",
+    "supportSummary": "Get help with Secret Video Message creation, video import and reveal errors. See what device and file details to include without sending private messages.",
+    "creationSteps": ["Write your note, choose a scene, and edit the cover title and subtitle.", "Choose a portrait or landscape video and check the cover preview.", "Create the video, then save or share the original exported file."],
+    "revealSteps": ["Save the original video created with Secret Video Message.", "Open Reveal a Message. On iPhone or iPad, choose Photos or Files; on Mac, choose a local video file.", "Wait for the text to appear, then copy it. Created and received videos are available in History."],
+    "shareHeading": "Use the system Share Sheet",
+    "shareHelp": "In a supported app, select the message video and open the system Share Sheet to use the reveal extension. Availability depends on the source app and device; if it is missing, enable the extension in the share options or import the saved file in the main app.",
+    "supportHelp": "Include your device, operating system, app version, error text and whether you are creating or revealing a video. Say whether the file is original or has been compressed or edited. Do not email private messages or sensitive videos; use a non-sensitive test note if a sample is needed.",
+    "faqs": [
+      ["Does the recipient need Secret Video Message?", "Yes. The recipient needs a compatible copy of this app on iPhone, iPad or Mac. Save the video file and import it to recover the text. A normal video player does not reveal the message."],
+      ["Can it read hidden text in any video or scan any QR code?", "No. The reveal workflow reads the QR message-video format created with Secret Video Message. It is not a general-purpose camera QR scanner or a decoder for arbitrary videos."],
+      ["Why might a shared video fail to reveal its message?", "The QR frames carry the text. Compression, trimming, filters or screen recording can damage them. Ask for the original exported file, preferably sent as a file or document; not every transfer method preserves it."],
+      ["Is hidden text a password or access-control guarantee?", "No. Anyone who has the video and a compatible app can reveal it. No recipient identity check or password gate is promised. Use it for surprises and personal notes, not passwords, financial details or other sensitive information."],
+      ["Can I customize the cover and choose portrait or landscape?", "Yes. Write your note, choose a scene, edit the cover title and subtitle, and select portrait or landscape before creating the video. The cover preview follows the selected format."],
+      ["Does the video unlock at a scheduled time?", "No. There is no timed unlock or self-destruct feature. A reveal-later note is an invitation to open it at a suitable moment, not a technical restriction on when it can be read."]
+    ]
+  },
+  "zh-Hans": {
+    "title": "把一句留言，", "accent": "做成二维码视频。",
+    "summary": "视频密信可在 iPhone、iPad 和 Mac 上把文字做成二维码视频。分享原始文件后，接收方在本 App 中导入，即可还原留言。",
+    "featuresTitle": "从创建、分享，到还原留言",
+    "helpSummary": "视频密信使用帮助：编辑封面、选择横竖版、生成并分享原文件，在 iPhone、iPad 或 Mac 中导入还原；附分享扩展及读取失败排查。",
+    "supportSummary": "视频密信支持：获取生成、导入和还原视频时的帮助，了解联系支持需提供的设备、版本和文件信息，不必发送私密留言。",
+    "creationSteps": ["写下留言，选择场景，编辑封面标题和副标题。", "选择横版或竖版视频，检查封面预览。", "生成视频，保存或分享导出的原始文件。"],
+    "revealSteps": ["保存由视频密信制作的视频原文件。", "打开“查看隐藏消息”。iPhone 或 iPad 可从相册或文件选择；Mac 可选择本地视频文件。", "等待文字还原后复制内容；创建和接收的视频也可在历史记录中找到。"],
+    "shareHeading": "使用系统分享菜单",
+    "shareHelp": "在支持的 App 中选中密信视频，打开系统分享菜单，通过显示扩展还原内容。具体入口取决于来源 App 和设备；找不到时，可在分享选项中启用扩展，或先保存文件，再在主 App 中导入。",
+    "supportHelp": "请说明设备、系统版本、App 版本、错误提示，以及正在创建还是查看视频，并注明是否为原文件、是否经过压缩或编辑。不要通过邮件发送私密留言或敏感视频；如需示例，请使用不含敏感内容的测试留言。",
+    "faqs": [
+      ["接收方也需要安装视频密信吗？", "需要。接收方需在 iPhone、iPad 或 Mac 上使用兼容版本的视频密信，保存视频文件后导入还原。普通视频播放器不会直接显示还原文字。"],
+      ["可以读取任意视频的隐藏文字，或扫描任意二维码吗？", "不可以。查看流程读取的是视频密信制作的二维码消息视频格式，不是通用相机扫码器，也不能解码任意视频里的所谓隐藏内容。"],
+      ["分享后为什么可能无法还原消息？", "文字由二维码帧承载。压缩、裁剪、滤镜或录屏可能破坏这些画面。请索取原始导出文件，尽量以“文件”或“文档”方式发送；并非所有传输方式都能保持内容完整。"],
+      ["隐藏文字等于密码保护或访问权限控制吗？", "不等于。持有视频和兼容 App 的人都可以还原内容，并不承诺验证接收方身份或提供口令门槛。适合惊喜和私人留言，不适合密码、财务资料等敏感信息。"],
+      ["可以编辑封面、选择横版或竖版吗？", "可以。输入留言、选择场景后，可编辑封面标题和副标题，并在生成前选择横版或竖版。封面预览会随所选比例更新。"],
+      ["视频会在指定时间自动解锁吗？", "不会。App 没有定时解锁或阅后即焚功能。“之后再看”是一种打开留言的约定，不是限制读取时间的技术功能。"]
+    ]
+  },
+  "zh-Hant": {
+    "title": "把一句留言，", "accent": "做成 QR 影片。",
+    "summary": "視頻密信可在 iPhone、iPad 和 Mac 上把文字做成 QR 影片。分享原始檔案後，接收方在本 App 中匯入，即可還原留言。",
+    "featuresTitle": "從建立、分享，到還原留言",
+    "helpSummary": "視頻密信使用說明：編輯封面、選擇橫直向、產生並分享原始檔案，在 iPhone、iPad 或 Mac 中匯入還原；附分享延伸功能及讀取失敗排查。",
+    "supportSummary": "視頻密信支援：取得建立、匯入和還原影片時的協助，了解聯絡支援需提供的裝置、版本和檔案資訊，無須傳送私密留言。",
+    "creationSteps": ["寫下留言，選擇場景，編輯封面標題和副標題。", "選擇橫向或直向影片，檢查封面預覽。", "產生影片，儲存或分享匯出的原始檔案。"],
+    "revealSteps": ["儲存由視頻密信製作的原始影片檔案。", "開啟「查看隱藏訊息」。iPhone 或 iPad 可從照片或檔案選擇；Mac 可選擇本機影片檔案。", "等待文字還原後複製內容；建立和接收的影片也可在歷史紀錄中找到。"],
+    "shareHeading": "使用系統分享選單",
+    "shareHelp": "在支援的 App 中選取密信影片，開啟系統分享選單，透過顯示延伸功能還原內容。入口取決於來源 App 和裝置；找不到時，可在分享選項中啟用延伸功能，或先儲存檔案，再在主 App 中匯入。",
+    "supportHelp": "請說明裝置、系統版本、App 版本、錯誤提示，以及正在建立還是查看影片，並註明是否為原始檔案、是否經過壓縮或編輯。請勿透過郵件傳送私密留言或敏感影片；如需範例，請使用不含敏感內容的測試留言。",
+    "faqs": [
+      ["接收方也需要安裝視頻密信嗎？", "需要。接收方需在 iPhone、iPad 或 Mac 上使用相容版本的視頻密信，儲存影片檔案後匯入還原。一般影片播放器不會直接顯示還原文字。"],
+      ["可以讀取任意影片的隱藏文字，或掃描任意 QR 碼嗎？", "不可以。查看流程讀取的是視頻密信製作的 QR 訊息影片格式，不是通用相機掃碼器，也不能解碼任意影片裡所謂的隱藏內容。"],
+      ["分享後為什麼可能無法還原訊息？", "文字由 QR 畫格承載。壓縮、裁剪、濾鏡或螢幕錄影可能破壞這些畫面。請索取原始匯出檔案，盡量以「檔案」或「文件」方式傳送；並非所有傳輸方式都能保持內容完整。"],
+      ["隱藏文字等於密碼保護或存取權限控制嗎？", "不等於。持有影片和相容 App 的人都可以還原內容，並不承諾驗證接收方身分或提供密碼門檻。適合驚喜和私人留言，不適合密碼、財務資料等敏感資訊。"],
+      ["可以編輯封面、選擇橫向或直向嗎？", "可以。輸入留言、選擇場景後，可編輯封面標題和副標題，並在產生前選擇橫向或直向。封面預覽會隨所選比例更新。"],
+      ["影片會在指定時間自動解鎖嗎？", "不會。App 沒有定時解鎖或閱後即焚功能。「之後再看」是一種開啟留言的約定，不是限制讀取時間的技術功能。"]
+    ]
+  },
+  "de-DE": {
+    "title": "Mach aus Text", "accent": "ein QR-Video.",
+    "summary": "Geheime Videobotschaft macht Text auf iPhone, iPad und Mac zum QR-Video. Teile die Originaldatei; der Empfänger importiert sie in dieser App, um die Notiz zu lesen.",
+    "featuresTitle": "Nachrichtenvideos erstellen, teilen und öffnen",
+    "helpSummary": "QR-Videos erstellen, Cover anpassen und Originaldateien auf iPhone, iPad und Mac importieren. Hilfe zum Teilen-Menü und zu Lesefehlern.",
+    "supportSummary": "Hilfe zu Geheime Videobotschaft: Videos erstellen, importieren und öffnen. Welche Geräte- und Dateiangaben helfen, ohne private Notizen zu senden.",
+    "creationSteps": ["Schreibe eine Notiz, wähle eine Szene und bearbeite Titel und Untertitel des Covers.", "Wähle Hoch- oder Querformat und prüfe die Cover-Vorschau.", "Erstelle das Video und speichere oder teile die exportierte Originaldatei."],
+    "revealSteps": ["Speichere die mit Geheime Videobotschaft erstellte Originaldatei.", "Öffne Nachricht enthüllen. Wähle auf iPhone oder iPad Fotos oder Dateien; auf dem Mac eine lokale Videodatei.", "Warte auf den Text und kopiere ihn. Erstellte und empfangene Videos findest du im Verlauf."],
+    "shareHeading": "Das Teilen-Menü des Systems verwenden",
+    "shareHelp": "Wähle das Nachrichtenvideo in einer unterstützten App und öffne das systemweite Teilen-Menü, um die Erweiterung zum Enthüllen zu verwenden. Die Verfügbarkeit hängt von App und Gerät ab. Aktiviere die Erweiterung in den Teilen-Optionen oder importiere die gespeicherte Datei in der Haupt-App.",
+    "supportHelp": "Nenne Gerät, Betriebssystem, App-Version, Fehlermeldung und ob du ein Video erstellst oder öffnest. Gib an, ob die Datei original, komprimiert oder bearbeitet ist. Sende keine privaten Nachrichten oder sensiblen Videos per E-Mail; verwende bei Bedarf eine unbedenkliche Testnotiz.",
+    "faqs": [
+      ["Braucht der Empfänger ebenfalls die App?", "Ja. Er benötigt eine kompatible Version von Geheime Videobotschaft auf iPhone, iPad oder Mac. Die Videodatei wird gespeichert und importiert. Ein normaler Videoplayer zeigt den wiederhergestellten Text nicht an."],
+      ["Liest die App versteckten Text aus beliebigen Videos oder jeden QR-Code?", "Nein. Sie liest das QR-Nachrichtenvideoformat von Geheime Videobotschaft. Sie ist weder ein allgemeiner Kamera-QR-Scanner noch ein Decoder für beliebige Videos."],
+      ["Warum lässt sich ein geteiltes Video nicht mehr lesen?", "QR-Bilder tragen den Text. Komprimierung, Zuschneiden, Filter oder Bildschirmaufnahmen können sie beschädigen. Bitte um die exportierte Originaldatei, möglichst als Datei oder Dokument; nicht jede Übertragung erhält sie unverändert."],
+      ["Bedeutet versteckter Text Passwortschutz oder Zugriffskontrolle?", "Nein. Jeder mit dem Video und einer kompatiblen App kann den Text lesen. Eine Identitätsprüfung oder Passwortsperre wird nicht versprochen. Nutze die App für Überraschungen und persönliche Notizen, nicht für Passwörter oder Finanzdaten."],
+      ["Kann ich Cover und Videoformat anpassen?", "Ja. Wähle eine Szene, bearbeite Cover-Titel und Untertitel und entscheide dich vor dem Erstellen für Hoch- oder Querformat. Die Vorschau folgt dem gewählten Format."],
+      ["Wird das Video zu einer festgelegten Zeit freigeschaltet?", "Nein. Es gibt weder zeitgesteuertes Entsperren noch Selbstzerstörung. Später öffnen ist eine Einladung zum passenden Moment, keine technische Lesesperre."]
+    ]
+  },
+  "es-ES": {
+    "title": "Convierte una nota", "accent": "en un vídeo QR.",
+    "summary": "Mensaje de Vídeo Secreto convierte texto en vídeos QR en iPhone, iPad y Mac. Comparte el archivo original; el destinatario lo importa en esta app para leer la nota.",
+    "featuresTitle": "Crea, comparte y revela vídeos con mensajes",
+    "helpSummary": "Aprende a crear vídeos QR, editar portadas e importar originales en iPhone, iPad y Mac. Ayuda con Compartir y errores al revelar mensajes.",
+    "supportSummary": "Ayuda con Mensaje de Vídeo Secreto: creación, importación y lectura de vídeos. Qué datos del dispositivo y archivo enviar sin compartir notas privadas.",
+    "creationSteps": ["Escribe una nota, elige una escena y edita el título y subtítulo de la portada.", "Elige un vídeo vertical u horizontal y revisa la vista previa.", "Crea el vídeo y guarda o comparte el archivo original exportado."],
+    "revealSteps": ["Guarda el vídeo original creado con Mensaje de Vídeo Secreto.", "Abre Revelar un mensaje. En iPhone o iPad elige Fotos o Archivos; en Mac, un archivo de vídeo local.", "Espera a que aparezca el texto y cópialo. Los vídeos creados y recibidos están en el historial."],
+    "shareHeading": "Usar el menú Compartir del sistema",
+    "shareHelp": "Selecciona el vídeo del mensaje en una app compatible y abre el menú Compartir del sistema para usar la extensión. Su disponibilidad depende de la app de origen y del dispositivo. Si no aparece, actívala en las opciones de compartir o importa el archivo guardado en la app principal.",
+    "supportHelp": "Indica el dispositivo, sistema operativo, versión de la app, error y si intentas crear o revelar un vídeo. Aclara si el archivo es original, comprimido o editado. No envíes mensajes privados ni vídeos sensibles por correo; utiliza una nota de prueba sin información sensible si hace falta una muestra.",
+    "faqs": [
+      ["¿El destinatario también necesita la app?", "Sí. Necesita una versión compatible de Mensaje de Vídeo Secreto en iPhone, iPad o Mac. Debe guardar el archivo e importarlo. Un reproductor de vídeo normal no revela el texto del mensaje."],
+      ["¿Puede leer texto oculto de cualquier vídeo o escanear cualquier QR?", "No. Lee el formato de vídeo con mensajes QR creado por Mensaje de Vídeo Secreto. No es un escáner QR de cámara de uso general ni un descodificador de vídeos arbitrarios."],
+      ["¿Por qué puede fallar la lectura de un vídeo compartido?", "Los fotogramas QR contienen el texto. La compresión, los recortes, los filtros o la grabación de pantalla pueden dañarlos. Pide el archivo original exportado, preferiblemente como archivo o documento; no todas las transferencias lo conservan intacto."],
+      ["¿Ocultar texto garantiza contraseña o control de acceso?", "No. Cualquier persona con el vídeo y una app compatible puede revelarlo. No se promete comprobar la identidad ni bloquearlo con contraseña. Úsalo para sorpresas y notas personales, no para contraseñas o datos financieros."],
+      ["¿Puedo personalizar la portada y la orientación?", "Sí. Elige una escena, edita el título y subtítulo de la portada y selecciona formato vertical u horizontal antes de crear el vídeo. La vista previa sigue el formato elegido."],
+      ["¿Se desbloquea el vídeo a una hora programada?", "No. No hay desbloqueo programado ni autodestrucción. Abrirlo más tarde es una invitación a elegir el momento, no una restricción técnica para leerlo."]
+    ]
+  },
+  "ru": {
+    "title": "Превратите текст", "accent": "в QR-видео.",
+    "summary": "Скрытое видеосообщение превращает текст в QR-видео на iPhone, iPad и Mac. Отправьте исходный файл: получатель импортирует его в это приложение и прочитает записку.",
+    "featuresTitle": "Создавайте, отправляйте и раскрывайте видеозаписки",
+    "helpSummary": "Как создавать QR-видео, менять обложку и импортировать оригиналы на iPhone, iPad и Mac. Системное меню Поделиться и помощь при ошибках чтения.",
+    "supportSummary": "Поддержка приложения Скрытое видеосообщение: создание, импорт и раскрытие видео. Какие сведения об устройстве и файле сообщить без личных записок.",
+    "creationSteps": ["Напишите записку, выберите сцену и измените заголовок и подзаголовок обложки.", "Выберите портретный или альбомный формат и проверьте предпросмотр обложки.", "Создайте видео и сохраните или отправьте исходный экспортированный файл."],
+    "revealSteps": ["Сохраните исходное видео, созданное приложением Скрытое видеосообщение.", "Откройте Раскрыть сообщение. На iPhone или iPad выберите Фото или Файлы; на Mac — локальный видеофайл.", "Дождитесь текста и скопируйте его. Созданные и полученные видео доступны в истории."],
+    "shareHeading": "Используйте системное меню Поделиться",
+    "shareHelp": "В поддерживаемом приложении выберите видео сообщения и откройте системное меню Поделиться, чтобы использовать расширение для раскрытия. Доступность зависит от приложения и устройства. Если расширения нет, включите его в настройках меню или импортируйте сохранённый файл в основное приложение.",
+    "supportHelp": "Укажите устройство, систему, версию приложения, текст ошибки и действие: создание или раскрытие видео. Уточните, исходный ли это файл, был ли он сжат или изменён. Не отправляйте личные сообщения и чувствительные видео по почте; при необходимости используйте безопасную тестовую записку.",
+    "faqs": [
+      ["Нужно ли получателю это приложение?", "Да. Нужна совместимая версия приложения Скрытое видеосообщение на iPhone, iPad или Mac. Получатель сохраняет видеофайл и импортирует его. Обычный видеоплеер не показывает восстановленный текст."],
+      ["Можно ли прочитать скрытый текст в любом видео или любой QR-код?", "Нет. Приложение читает собственный формат видеосообщений с QR-данными. Это не универсальный QR-сканер камеры и не декодер произвольных видео."],
+      ["Почему отправленное видео может не раскрыться?", "Текст содержится в QR-кадрах. Сжатие, обрезка, фильтры и запись экрана могут их повредить. Попросите исходный экспортированный файл, желательно отправленный как файл или документ: не каждый способ передачи сохраняет его без изменений."],
+      ["Скрытый текст означает защиту паролем или контроль доступа?", "Нет. Любой человек с видео и совместимым приложением может прочитать текст. Проверка личности и парольный доступ не обещаются. Используйте приложение для сюрпризов и личных записок, а не для паролей или финансовых данных."],
+      ["Можно ли менять обложку и ориентацию видео?", "Да. Выберите сцену, измените заголовок и подзаголовок обложки, затем выберите портретный или альбомный формат перед созданием. Предпросмотр соответствует выбранному формату."],
+      ["Открывается ли видео по расписанию?", "Нет. Функций открытия по времени и самоуничтожения нет. Открыть позже — пожелание выбрать подходящий момент, а не технический запрет на чтение."]
+    ]
+  },
+  "ar": {
+    "title": "حوّل ملاحظتك", "accent": "إلى فيديو QR.",
+    "summary": "يحوّل تطبيق رسالة فيديو سرية النص إلى فيديو QR على iPhone وiPad وMac. شارك الملف الأصلي ليستورده المستلم في هذا التطبيق ويكشف الملاحظة.",
+    "featuresTitle": "أنشئ فيديو الرسالة وشاركه واكشف محتواه",
+    "helpSummary": "تعلّم إنشاء فيديو QR وتعديل الغلاف واستيراد الملفات الأصلية على iPhone وiPad وMac، مع مساعدة لقائمة المشاركة وأخطاء كشف الرسائل.",
+    "supportSummary": "دعم رسالة فيديو سرية لإنشاء الفيديو واستيراده وكشفه. تعرّف على معلومات الجهاز والملف المفيدة دون إرسال ملاحظاتك الخاصة.",
+    "creationSteps": ["اكتب ملاحظتك واختر مشهداً وعدّل عنوان الغلاف والعنوان الفرعي.", "اختر فيديو طولياً أو أفقياً وتحقق من معاينة الغلاف.", "أنشئ الفيديو ثم احفظ الملف الأصلي المُصدَّر أو شاركه."],
+    "revealSteps": ["احفظ الفيديو الأصلي الذي أُنشئ بتطبيق رسالة فيديو سرية.", "افتح كشف رسالة. على iPhone أو iPad اختر الصور أو الملفات؛ وعلى Mac اختر ملف فيديو محلياً.", "انتظر ظهور النص ثم انسخه. تجد الفيديوهات المنشأة والمستلمة في السجل."],
+    "shareHeading": "استخدام قائمة المشاركة في النظام",
+    "shareHelp": "حدد فيديو الرسالة في تطبيق مدعوم وافتح قائمة المشاركة في النظام لاستخدام امتداد الكشف. يعتمد توفره على التطبيق والجهاز. إذا لم يظهر، فعّله في خيارات المشاركة أو احفظ الملف واستورده في التطبيق الرئيسي.",
+    "supportHelp": "اذكر الجهاز ونظام التشغيل وإصدار التطبيق ونص الخطأ وهل تحاول إنشاء الفيديو أم كشفه. وضّح إن كان الملف أصلياً أو مضغوطاً أو معدّلاً. لا ترسل رسائل خاصة أو فيديوهات حساسة بالبريد؛ استخدم ملاحظة تجريبية غير حساسة إذا لزم مثال.",
+    "faqs": [
+      ["هل يحتاج المستلم إلى التطبيق أيضاً؟", "نعم. يحتاج إلى نسخة متوافقة من رسالة فيديو سرية على iPhone أو iPad أو Mac، ثم يحفظ ملف الفيديو ويستورده. مشغل الفيديو العادي لا يُظهر النص المستعاد."],
+      ["هل يقرأ نصاً مخفياً من أي فيديو أو يمسح أي رمز QR؟", "لا. يقرأ صيغة فيديو رسائل QR التي ينشئها هذا التطبيق. ليس ماسح QR عاماً بالكاميرا ولا أداة لفك محتوى أي فيديو."],
+      ["لماذا قد يفشل كشف رسالة من فيديو تمت مشاركته؟", "تحمل إطارات QR النص. قد يضر بها الضغط أو القص أو الفلاتر أو تسجيل الشاشة. اطلب الملف الأصلي المُصدَّر، ويفضل إرساله كملف أو مستند؛ لا تحافظ كل طرق النقل عليه كما هو."],
+      ["هل يعني إخفاء النص حمايته بكلمة مرور أو التحكم في الوصول؟", "لا. يمكن لأي شخص لديه الفيديو وتطبيق متوافق كشف النص. لا نعد بالتحقق من هوية المستلم أو ببوابة كلمة مرور. استخدمه للمفاجآت والملاحظات الشخصية، لا لكلمات المرور أو البيانات المالية."],
+      ["هل يمكن تعديل الغلاف واختيار اتجاه الفيديو؟", "نعم. اختر مشهداً وعدّل عنوان الغلاف والعنوان الفرعي، ثم اختر الاتجاه الطولي أو الأفقي قبل إنشاء الفيديو. تتبع المعاينة التنسيق المختار."],
+      ["هل يفتح الفيديو في موعد محدد؟", "لا. لا توجد ميزة فتح مجدول أو إتلاف ذاتي. فتح الملاحظة لاحقاً دعوة لاختيار اللحظة المناسبة، وليس قيداً تقنياً على وقت قراءتها."]
+    ]
+  },
+  "hi": {
+    "title": "अपने टेक्स्ट को", "accent": "QR वीडियो में बदलें।",
+    "summary": "सीक्रेट वीडियो मैसेज iPhone, iPad और Mac पर टेक्स्ट को QR वीडियो बनाता है। मूल फ़ाइल शेयर करें; प्राप्तकर्ता इसी ऐप में इम्पोर्ट करके आपका नोट पढ़ता है।",
+    "featuresTitle": "संदेश वीडियो बनाएं, शेयर करें और खोलें",
+    "helpSummary": "iPhone, iPad और Mac पर QR वीडियो बनाना, कवर बदलना और मूल फ़ाइल इम्पोर्ट करना सीखें। शेयर मेनू और संदेश पढ़ने की त्रुटियों में मदद पाएं।",
+    "supportSummary": "सीक्रेट वीडियो मैसेज में वीडियो बनाने, इम्पोर्ट करने और खोलने में सहायता। निजी नोट भेजे बिना डिवाइस और फ़ाइल की उपयोगी जानकारी देना सीखें।",
+    "creationSteps": ["नोट लिखें, दृश्य चुनें और कवर का शीर्षक व उपशीर्षक बदलें।", "पोर्ट्रेट या लैंडस्केप वीडियो चुनें और कवर का प्रीव्यू देखें।", "वीडियो बनाएं और एक्सपोर्ट की गई मूल फ़ाइल सेव या शेयर करें।"],
+    "revealSteps": ["सीक्रेट वीडियो मैसेज से बनाया गया मूल वीडियो सेव करें।", "संदेश दिखाएं खोलें। iPhone या iPad पर फ़ोटो या फ़ाइलें चुनें; Mac पर स्थानीय वीडियो फ़ाइल चुनें।", "टेक्स्ट आने की प्रतीक्षा करें और कॉपी करें। बनाए और प्राप्त किए गए वीडियो इतिहास में मिलते हैं।"],
+    "shareHeading": "सिस्टम का शेयर मेनू इस्तेमाल करें",
+    "shareHelp": "समर्थित ऐप में संदेश वीडियो चुनें और सिस्टम का शेयर मेनू खोलकर संदेश दिखाने वाला एक्सटेंशन इस्तेमाल करें। उपलब्धता स्रोत ऐप और डिवाइस पर निर्भर है। यह न दिखे तो शेयर विकल्पों में चालू करें या सेव की गई फ़ाइल मुख्य ऐप में इम्पोर्ट करें।",
+    "supportHelp": "डिवाइस, ऑपरेटिंग सिस्टम, ऐप संस्करण, त्रुटि और वीडियो बनाने या खोलने का चरण बताएं। यह भी बताएं कि फ़ाइल मूल है, कंप्रेस की गई है या बदली गई है। निजी संदेश या संवेदनशील वीडियो ईमेल न करें; नमूना चाहिए तो गैर-संवेदनशील टेस्ट नोट इस्तेमाल करें।",
+    "faqs": [
+      ["क्या प्राप्तकर्ता को भी यह ऐप चाहिए?", "हाँ। iPhone, iPad या Mac पर सीक्रेट वीडियो मैसेज का संगत संस्करण चाहिए। वीडियो फ़ाइल सेव करके इसी ऐप में इम्पोर्ट करें। सामान्य वीडियो प्लेयर में संदेश का टेक्स्ट नहीं दिखता।"],
+      ["क्या यह किसी भी वीडियो का छिपा टेक्स्ट या कोई भी QR कोड पढ़ सकता है?", "नहीं। यह सीक्रेट वीडियो मैसेज से बने QR संदेश वीडियो का प्रारूप पढ़ता है। यह सामान्य कैमरा QR स्कैनर या मनमाने वीडियो का डिकोडर नहीं है।"],
+      ["शेयर किए गए वीडियो से संदेश क्यों नहीं खुल सकता?", "टेक्स्ट QR फ़्रेम में रहता है। कंप्रेशन, ट्रिमिंग, फ़िल्टर या स्क्रीन रिकॉर्डिंग उन्हें नुकसान पहुँचा सकते हैं। एक्सपोर्ट की गई मूल फ़ाइल माँगें, बेहतर है फ़ाइल या दस्तावेज़ के रूप में भेजें; हर ट्रांसफ़र तरीका इसे जस का तस नहीं रखता।"],
+      ["क्या छिपा टेक्स्ट पासवर्ड या एक्सेस नियंत्रण की गारंटी है?", "नहीं। वीडियो और संगत ऐप रखने वाला कोई भी व्यक्ति टेक्स्ट पढ़ सकता है। प्राप्तकर्ता की पहचान जाँच या पासवर्ड गेट का वादा नहीं है। इसे सरप्राइज़ और निजी नोट के लिए इस्तेमाल करें, पासवर्ड या वित्तीय विवरण के लिए नहीं।"],
+      ["क्या कवर और वीडियो का ओरिएंटेशन बदल सकता हूँ?", "हाँ। दृश्य चुनें, कवर का शीर्षक व उपशीर्षक बदलें और वीडियो बनाने से पहले पोर्ट्रेट या लैंडस्केप चुनें। प्रीव्यू चुने गए प्रारूप के अनुसार बदलता है।"],
+      ["क्या वीडियो तय समय पर अनलॉक होता है?", "नहीं। तय समय पर अनलॉक या अपने आप मिटने की सुविधा नहीं है। बाद में खोलना सही समय चुनने का अनुरोध है, पढ़ने के समय पर तकनीकी रोक नहीं।"]
+    ]
+  }
+}

@@ -11,19 +11,48 @@ No packages need to be installed. Node 20 or newer is sufficient.
 ```sh
 npm run build
 npm run check
+npm test
 npm run dev
 ```
 
 The local server listens on `http://127.0.0.1:4173` and supports the same extensionless content routes as Cloudflare Pages.
 
-- `content/home.json`: complete homepage copy for English, Simplified Chinese, Traditional Chinese, German, Spanish, Russian, Arabic and Hindi.
+- `content/home.json`: navigation, screenshot labels, workflow and use-case copy in all 8 languages.
+- `content/product.json`: localized product definition, search descriptions, native import steps, support instructions and six factual FAQs per language.
+- `content/app-metadata.json`: reviewed names, subtitles, feature paragraphs and former-name copy from the local iOS/macOS Fastlane descriptions. The snapshot is not evidence of a remote App Store Connect update. It contains no hidden keyword lists, account data, usage statistics or credentials.
+- `content/guides.json`: the three English guides, with one source for visible and structured HowTo steps.
 - `design-system/README.md` and `design-system/tokens.json`: brand rules, light/dark colors, type, spacing and radii.
 - `style/base.css`: responsive website layout.
 - `script/site.js`: progressive screenshot switching. FAQ disclosures use native HTML and work without JavaScript.
-- `scripts/build.mjs`: generates homepages, shares navigation across 35 canonical pages, and fingerprints runtime CSS/JavaScript. It preserves document copy and existing SEO metadata.
-- `scripts/validate.mjs`: validates tokens, text/control contrast, all sitemap routes, local links, canonical tags, reciprocal hreflang and JSON-LD.
+- `scripts/build.mjs` and `scripts/site-content.mjs`: generate home/help/support/guide content, consistent search/social metadata and JSON-LD across 35 canonical pages. Preserve privacy-policy body copy and dates. Existing URLs, canonical/hreflang relationships and screenshot content fingerprints remain intact.
+- `scripts/validate.mjs`: validates tokens, text/control contrast, language/RTL, titles, search/social descriptions, all sitemap routes, local links, canonical tags, reciprocal hreflang and JSON-LD.
+- `scripts/tests/site-content.test.mjs`: verifies visible/structured content parity, localized identity, FAQ/HowTo accuracy, safe escaping and byte-stable repeat builds.
 
 Commit generated HTML and fingerprinted runtime assets alongside their source. The existing Cloudflare Pages project serves this repository as a static website, so a deployment does not require a new build configuration.
+
+## Metadata Sync and Product Facts
+
+The 2026-11-07 copy follows the local App metadata and implemented native features: write text, choose a scene, edit the cover title/subtitle, select portrait or landscape, create and share the original video, then import it in a compatible app to reveal the message. History retains created and received videos. Share-extension availability depends on the source app/device. Photos/Files applies to iPhone/iPad; Mac imports a local video file.
+
+From this website checkout, explicitly refresh and verify the snapshot after reviewing parent App metadata:
+
+```sh
+npm run sync:metadata
+npm run check:metadata
+npm run build
+npm run check
+npm test
+```
+
+`sync:metadata` reads the parent `../fastlane` by default; use `node scripts/sync-app-metadata.mjs --source=/absolute/path/to/fastlane` for another checkout. It fails if the description structure changes or the shared iOS/macOS feature sections differ, so platform differences cannot silently be flattened. Review `content/product.json` and `content/guides.json` manually when capabilities change. Regular build/check/test commands work independently of the parent repository. `check:metadata` only checks local inputs; it does not authenticate, upload, or submit an App.
+
+The former name is **QR Video Creator & Reader**, matching the reviewed metadata. The app does not promise identity checks, a password gate, timed unlocking, self-destruction, arbitrary-video decoding, generic camera QR scanning, or reliable decoding after any transfer/compression. Do not use hidden text as a confidentiality guarantee.
+
+## SEO and AI Search
+
+Product definitions, capabilities, usage requirements, limitations and FAQs are rendered in ordinary HTML, including when JavaScript is disabled. Social descriptions and JSON-LD derive from that same content. Homepage FAQ markup is not repeated on help pages; guide HowTo steps match their visible lists. Root pages do not carry a one-item breadcrumb. Arabic uses RTL and a valid `ar_SA` Open Graph locale.
+
+`SoftwareApplication` is descriptive entity markup, not a claim of eligibility for a Google software-app rich result. No unverified price, ratings, reviews or release version is added. FAQ and HowTo descriptions do not promise special Google search displays. [Google's AI-search guidance](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide) emphasizes the same crawlable, useful content as SEO; no special AI schema or llms.txt is required. Do not claim rankings, indexing, downloads or AI citations have improved without measurement.
 
 ## Images and Fonts
 

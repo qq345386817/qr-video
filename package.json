@@ -3,8 +3,11 @@
   "private": true,
   "type": "module",
   "scripts": {
+    "sync:metadata": "node scripts/sync-app-metadata.mjs",
+    "check:metadata": "node scripts/sync-app-metadata.mjs --check",
     "build": "node scripts/build.mjs",
     "check": "node scripts/validate.mjs",
+    "test": "node --test scripts/tests/*.test.mjs",
     "dev": "node scripts/serve.mjs"
   },
   "engines": { "node": ">=20" }

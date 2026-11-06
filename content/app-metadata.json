@@ -1,0 +1,224 @@
+{
+  "schemaVersion": 1,
+  "source": "Reviewed local Fastlane copy; not a claim that App Store Connect has been updated.",
+  "appStoreId": "6504264474",
+  "formerName": "QR Video Creator & Reader",
+  "locales": {
+    "en": {
+      "name": "Secret Video Message",
+      "subtitle": "Hide text in QR videos",
+      "sections": [
+        [
+          "Make the reveal your own",
+          "Write your message, choose a scene style and edit the cover title and subtitle. Create a portrait or landscape video for a greeting, an inside joke, a clue or a small surprise."
+        ],
+        [
+          "Open the message video in the app",
+          "Import a saved video created with Secret Video Message to recover its text. In supported apps, you can also use the system Share Sheet to send a message video to the reveal extension. Keep created and received message videos in History to revisit or share again."
+        ],
+        [
+          "Keep the original video intact",
+          "The QR frames carry the message. Send the original file when possible: compression, trimming, filters or screen recording may make it unreadable. A normal video player does not reveal the text; the recipient needs this app's reveal workflow."
+        ],
+        [
+          "A playful note with a little suspense",
+          "No app account is required. Anyone with the video and a compatible copy of the app can reveal it, so choose who receives the file. Use it for surprises and personal notes without treating hidden text as an access-control guarantee."
+        ]
+      ],
+      "formerNameCopy": "Previously known as QR Video Creator & Reader, Secret Video Message keeps the same core idea: turning text into a shareable QR video that can be opened later to reveal the hidden message.",
+      "sourceSha256": {
+        "ios": "3c9ca4a3a1a5682012a9429724934d93029d49659bbc98106832a2c5bd20c4c1",
+        "macos": "2baa5ffeae3800098bd603436c984b48c80d161b0ed2c928592055ec8afbda7d"
+      }
+    },
+    "zh-Hans": {
+      "name": "视频密信",
+      "subtitle": "把文字藏进二维码视频",
+      "sections": [
+        [
+          "为揭晓添一点仪式感",
+          "写下留言，选择场景风格，编辑封面标题和副标题。生成竖屏或横屏视频，用于祝福、彼此懂的梗、谜题线索或一份小惊喜。"
+        ],
+        [
+          "在 App 中打开密信视频",
+          "导入由视频密信制作并保存的视频，还原其中的文字。在支持的 App 中，也可通过系统分享菜单把密信视频交给显示扩展。创建和接收的视频可在历史记录中回看或再次分享。"
+        ],
+        [
+          "尽量保留原始视频",
+          "文字内容由二维码帧承载。请尽量分享原文件；压缩、裁剪、滤镜或录屏可能导致无法读取。普通视频播放器不会显示还原文字，接收方需要在本 App 中操作。"
+        ],
+        [
+          "让一句话多一点等待与惊喜",
+          "无需注册 App 账号。持有视频和兼容 App 的人可以还原内容，请选择好文件接收方。它适合惊喜和私人留言，不应把文字隐藏当作访问权限保证。"
+        ]
+      ],
+      "formerNameCopy": "视频密信曾用名“QR Video Creator & Reader”，核心用途仍然是把文字藏进可分享的二维码视频里，并在之后重新显示出来。",
+      "sourceSha256": {
+        "ios": "8b5410c3a4fcba7802afc0abb78b7b925deefa8a45452dcf0f46779a29c1b6e7",
+        "macos": "9d81d03b48cf25dfd16400f14a4c435eeab5a46dd27e1cc31c40ab78b1d70fe6"
+      }
+    },
+    "zh-Hant": {
+      "name": "視頻密信",
+      "subtitle": "把文字藏進 QR 影片",
+      "sections": [
+        [
+          "為揭曉添一點儀式感",
+          "寫下留言、選擇場景風格，編輯封面標題與副標題。產生直向或橫向影片，用於祝福、彼此懂的笑話、謎題線索或小驚喜。"
+        ],
+        [
+          "在 App 中開啟密信影片",
+          "匯入由視頻密信製作並儲存的影片，還原文字。在支援的 App 中，也可透過系統分享選單將密信影片交給顯示延伸功能。建立與接收的影片可在歷史紀錄中回看或再次分享。"
+        ],
+        [
+          "盡量保留原始影片",
+          "文字由 QR 影格承載。請盡量分享原始檔案；壓縮、裁剪、濾鏡或螢幕錄影可能導致無法讀取。一般影片播放器不會顯示還原文字，接收者需要在本 App 中操作。"
+        ],
+        [
+          "讓一句話多一點等待與驚喜",
+          "無需註冊 App 帳號。持有影片與相容 App 的人可以還原內容，請選擇好檔案接收者。適合驚喜與私人留言，不應將文字隱藏視為存取權限保證。"
+        ]
+      ],
+      "formerNameCopy": "視頻密信曾用名「QR Video Creator & Reader」，核心用途仍然是把文字藏進可分享的 QR 影片裡，並在之後重新顯示出來。",
+      "sourceSha256": {
+        "ios": "cc322c6bedc73025a94974e3f1cc6181245a95c8ed7e37c736015179ae7b1953",
+        "macos": "b03e6b1405f3fc9984e5c3dd017024ddb948a4d2793328da759ce429121ec94b"
+      }
+    },
+    "de-DE": {
+      "name": "Geheime Videobotschaft",
+      "subtitle": "Text in QR-Videos verstecken",
+      "sections": [
+        [
+          "Gestalte den Moment",
+          "Schreibe deine Nachricht, wähle einen Szenenstil und bearbeite Titel und Untertitel des Covers. Erstelle ein Hoch- oder Querformat für Grüße, Insiderwitze, Rätselhinweise oder kleine Überraschungen."
+        ],
+        [
+          "Das Nachrichtenvideo in der App öffnen",
+          "Importiere ein mit Secret Video Message erstelltes Video, um den Text wiederherzustellen. Unterstützte Apps können es auch über das Teilen-Menü an die Erweiterung übergeben. Erstellte und empfangene Videos lassen sich im Verlauf erneut öffnen oder teilen."
+        ],
+        [
+          "Die Originaldatei erhalten",
+          "QR-Bilder tragen die Nachricht. Teile möglichst das Original: Komprimieren, Kürzen, Filter oder Bildschirmaufnahmen können das Lesen verhindern. Ein normaler Videoplayer zeigt den wiederhergestellten Text nicht; dafür braucht der Empfänger diese App."
+        ],
+        [
+          "Eine spielerische Notiz mit Spannung",
+          "Kein App-Konto nötig. Wer die Datei und eine kompatible App besitzt, kann den Inhalt enthüllen. Wähle die Empfänger entsprechend; versteckter Text ist keine Garantie für Zugriffsschutz."
+        ]
+      ],
+      "formerNameCopy": "Früher hieß die App QR Video Creator & Reader. Die Grundidee bleibt gleich: Text in ein teilbares QR-Video verwandeln, das später geöffnet werden kann, um die versteckte Nachricht sichtbar zu machen.",
+      "sourceSha256": {
+        "ios": "31ad5a7195b8e3aa173bbfbdb9baa7bc0b4dcce823d7120f705a30d1d4b4274f",
+        "macos": "a4c50f9718a5998402fe299a855d93237e3d77f2292c21aba7166038534bacf4"
+      }
+    },
+    "es-ES": {
+      "name": "Mensaje de Vídeo Secreto",
+      "subtitle": "Oculta texto en vídeos QR",
+      "sections": [
+        [
+          "Prepara el momento",
+          "Escribe la nota, elige un estilo de escena y edita el título y subtítulo de la portada. Crea un vídeo vertical u horizontal para un saludo, una broma entre amigos, una pista o una sorpresa."
+        ],
+        [
+          "Abre el vídeo del mensaje en la app",
+          "Importa un vídeo creado con Secret Video Message para recuperar su texto. Las apps compatibles también pueden enviarlo a la extensión mediante Compartir. Vuelve a abrir o compartir vídeos creados y recibidos desde el historial."
+        ],
+        [
+          "Conserva el vídeo original",
+          "Los fotogramas QR contienen el mensaje. Comparte el archivo original cuando puedas: comprimir, recortar, aplicar filtros o grabar la pantalla puede impedir la lectura. El destinatario necesita esta app; un reproductor normal no muestra el texto recuperado."
+        ],
+        [
+          "Una nota con un poco de misterio",
+          "No hace falta una cuenta de la app. Cualquiera con el vídeo y una app compatible puede revelar el contenido. Elige a los destinatarios; ocultar texto no garantiza el control de acceso."
+        ]
+      ],
+      "formerNameCopy": "Antes se llamaba QR Video Creator & Reader. La idea principal sigue siendo la misma: convertir texto en un vídeo QR compartible que se puede abrir más tarde para revelar el mensaje oculto.",
+      "sourceSha256": {
+        "ios": "f2174018f935958bf3db6e947c21ad06f94374cfa5cb5068b7515c72e3e20ad9",
+        "macos": "f8b03fd823bd5c0f7ed4f7ff5bec76c2b4f292b2a38fe173b1e20e6470cc1d63"
+      }
+    },
+    "ru": {
+      "name": "Скрытое видеосообщение",
+      "subtitle": "Скрыть текст в QR-видео",
+      "sections": [
+        [
+          "Оформите момент раскрытия",
+          "Напишите сообщение, выберите стиль сцены и измените заголовок и подзаголовок обложки. Создайте вертикальное или горизонтальное видео для поздравления, шутки, подсказки или сюрприза."
+        ],
+        [
+          "Откройте видео сообщения в приложении",
+          "Импортируйте видео, созданное в Secret Video Message, чтобы восстановить текст. Поддерживаемые приложения могут передать его расширению через меню «Поделиться». Созданные и полученные видео можно снова открыть или отправить из истории."
+        ],
+        [
+          "Сохраните исходный файл",
+          "Сообщение хранится в QR-кадрах. По возможности отправляйте оригинал: сжатие, обрезка, фильтры или запись экрана могут помешать чтению. Обычный проигрыватель не раскрывает текст; получателю нужно это приложение."
+        ],
+        [
+          "Записка с небольшой интригой",
+          "Аккаунт приложения не нужен. Любой человек с файлом и совместимым приложением может раскрыть содержимое. Выбирайте получателей: скрытый текст не гарантирует ограничение доступа."
+        ]
+      ],
+      "formerNameCopy": "Раньше приложение называлось QR Video Creator & Reader. Основная идея осталась прежней: превращать текст в видео с QR-данными, которым можно поделиться и позже открыть, чтобы показать скрытое сообщение.",
+      "sourceSha256": {
+        "ios": "2a9637caf233b2cccbe16a6af8e8d539be7786994c704b7ffcbbb0db73db74e9",
+        "macos": "9a7e07a20bb01a10e0196162e94a306d868330f233562c7004194705bb99ae7a"
+      }
+    },
+    "ar": {
+      "name": "رسالة فيديو سرية",
+      "subtitle": "إخفاء نص في فيديو QR",
+      "sections": [
+        [
+          "اختر شكل المفاجأة",
+          "اكتب الرسالة واختر نمط المشهد وعدّل عنوان الغلاف والعنوان الفرعي. أنشئ فيديو عموديًا أو أفقيًا لتهنئة أو مزحة خاصة أو تلميح أو مفاجأة صغيرة."
+        ],
+        [
+          "افتح فيديو الرسالة في التطبيق",
+          "استورد فيديو أُنشئ بهذا التطبيق لاستعادة نصه. ويمكن للتطبيقات المدعومة إرساله إلى الإضافة عبر قائمة المشاركة. عد إلى الفيديوهات المنشأة والمستلمة في السجل لفتحها أو مشاركتها مجددًا."
+        ],
+        [
+          "احتفظ بالفيديو الأصلي",
+          "تحمل إطارات QR الرسالة. أرسل الملف الأصلي إن أمكن؛ فقد يمنع الضغط أو القص أو المرشحات أو تسجيل الشاشة قراءة النص. لا يكشف مشغّل الفيديو العادي النص، ويحتاج المستلم إلى هذا التطبيق."
+        ],
+        [
+          "ملاحظة مع قليل من التشويق",
+          "لا يلزم حساب في التطبيق. يستطيع أي شخص يملك الفيديو وتطبيقًا متوافقًا كشف المحتوى. اختر مستلمي الملف بعناية؛ إخفاء النص لا يضمن التحكم في الوصول."
+        ]
+      ],
+      "formerNameCopy": "كان التطبيق يُعرف سابقاً باسم QR Video Creator & Reader. الفكرة الأساسية ما زالت نفسها: تحويل النص إلى فيديو QR قابل للمشاركة، ويمكن فتحه لاحقاً لكشف الرسالة المخفية.",
+      "sourceSha256": {
+        "ios": "90cb452aa8462ed1e3c2b4058ac1904d6aa760bcf47bcc51978f913e34c8139c",
+        "macos": "586760410227d428041f9650b8b8b50390e186bda9fb73841ce40b2acfad7231"
+      }
+    },
+    "hi": {
+      "name": "सीक्रेट वीडियो मैसेज",
+      "subtitle": "QR वीडियो में टेक्स्ट छुपाएं",
+      "sections": [
+        [
+          "खुलासे का अंदाज़ चुनें",
+          "संदेश लिखें, दृश्य का रूप चुनें और कवर का शीर्षक व उपशीर्षक बदलें। शुभकामना, निजी मज़ाक, पहेली के सुराग या सरप्राइज़ के लिए लंबवत या क्षैतिज वीडियो बनाएँ।"
+        ],
+        [
+          "संदेश वाला वीडियो ऐप में खोलें",
+          "सीक्रेट वीडियो मैसेज से बनाए गए वीडियो को आयात करके पाठ वापस पाएँ। समर्थित ऐप के साझा मेनू से वीडियो को एक्सटेंशन में भी भेज सकते हैं। बनाए और मिले वीडियो इतिहास से फिर खोलें या साझा करें।"
+        ],
+        [
+          "मूल वीडियो सुरक्षित रखें",
+          "संदेश QR फ़्रेम में होता है। हो सके तो मूल फ़ाइल भेजें: संपीड़न, काटना, फ़िल्टर या स्क्रीन रिकॉर्डिंग पढ़ने में बाधा डाल सकते हैं। सामान्य प्लेयर पाठ नहीं खोलता; प्राप्तकर्ता को इस ऐप की आवश्यकता है।"
+        ],
+        [
+          "एक नोट, थोड़ी उत्सुकता",
+          "ऐप खाता बनाना ज़रूरी नहीं है। वीडियो और संगत ऐप रखने वाला कोई भी व्यक्ति सामग्री खोल सकता है। पाने वालों को सोचकर चुनें; पाठ छिपाना पहुँच पर नियंत्रण की गारंटी नहीं है।"
+        ]
+      ],
+      "formerNameCopy": "पहले इस ऐप का नाम QR Video Creator & Reader था। मूल विचार वही है: टेक्स्ट को एक शेयर करने योग्य QR वीडियो में बदलना, जिसे बाद में खोलकर छिपा हुआ संदेश दिखाया जा सके।",
+      "sourceSha256": {
+        "ios": "17b8d75feb9ba77588ea231389b675fa2b1c468877700be749cbabbe39d3cecc",
+        "macos": "42b405705ab14891c4ddedceada2115f97570bdf2761be0e134a49b00b289c62"
+      }
+    }
+  }
+}
