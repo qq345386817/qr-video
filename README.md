@@ -56,7 +56,7 @@ Product definitions, capabilities, usage requirements, limitations and FAQs are 
 
 ## Images and Fonts
 
-The 24 WebP images in `images/app/` come from the native App's 1.6.0 localized App Store captures: Create, Reveal and History in all 8 languages. They retain the original content and are downsampled to 660px wide at WebP quality 82. The hero uses CSS cropping to show the phone portion of the Create image. No interface is fabricated. Each image URL includes its content fingerprint so browsers do not retain an older App interface after an update.
+The 24 WebP images in `images/app/` come from the native App's 1.6.1 localized App Store captures: Create, Reveal and History in all 8 languages. They retain the original content and are downsampled to 660px wide at WebP quality 82. The hero uses CSS cropping to show the phone portion of the Create image. No interface is fabricated. Each image URL includes its content fingerprint so browsers do not retain an older App interface after an update.
 
 After generating and visually checking fresh native store screenshots, run `node scripts/update-app-screenshots.mjs ../fastlane/screenshots`, then build and check again. All 24 inputs are required before any website image is replaced.
 

@@ -16,7 +16,7 @@ Use the `display`, `section-title`, `heading`, `body`, `small` and `label` typog
 
 ## Iconography and Imagery
 
-Use the existing app icon from `favicon/` unchanged. Use inline, decorative stroke SVGs for arrows and simple action symbols, never emoji as interface icons. Website screenshots are compressed copies of the real 1.5.3 App Store captures, not invented interfaces. Their visible phone framing is cropped with CSS. No new logo is drawn, and no original screenshot pixels are retouched.
+Use the existing app icon from `favicon/` unchanged. Use inline, decorative stroke SVGs for arrows and simple action symbols, never emoji as interface icons. Website screenshots are compressed copies of the real 1.6.1 App Store captures, not invented interfaces. Their visible phone framing is cropped with CSS. No new logo is drawn, and no original screenshot pixels are retouched.
 
 ## Consuming This System
 
