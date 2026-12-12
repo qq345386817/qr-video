@@ -3,7 +3,7 @@ import { readFile } from 'node:fs/promises';
 import path from 'node:path';
 
 export const domain = 'https://qr-video.luopeike.com';
-export const revisedOn = '2026-11-07';
+export const revisedOn = '2026-12-12';
 export const languageTags = { en: 'en', 'zh-Hans': 'zh-CN', 'zh-Hant': 'zh-TW', 'de-DE': 'de-DE', 'es-ES': 'es-ES', ru: 'ru', ar: 'ar', hi: 'hi' };
 export const ogLocales = { en: 'en_US', 'zh-Hans': 'zh_CN', 'zh-Hant': 'zh_TW', 'de-DE': 'de_DE', 'es-ES': 'es_ES', ru: 'ru_RU', ar: 'ar_SA', hi: 'hi_IN' };
 export const routeFor = (locale, file = 'index.html') => `${locale === 'en' ? '/' : `/${locale}/`}${file === 'index.html' ? '' : file.replace(/\.html$/, '')}`;

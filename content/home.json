@@ -59,7 +59,35 @@
     ],
     "faqTitle": "Before you send your first note",
     "ctaTitle": "Make your next message a little different.",
-    "ctaLead": "Start with a few words. Let the reveal do the rest."
+    "ctaLead": "Start with a few words. Let the reveal do the rest.",
+    "demo": {
+      "kicker": "Interactive walkthrough",
+      "coverTitle": "A quiet note is waiting",
+      "coverSubtitle": "Open when the moment feels right",
+      "coverFoot": "Reveal it with Secret Video Message",
+      "landscape": "Landscape",
+      "portrait": "Portrait",
+      "stages": [
+        "Cover",
+        "QR video",
+        "Reveal"
+      ],
+      "qrHint": "Scan with iPhone or iPad",
+      "backToTop": "Back to top",
+      "fileNote": "Original .mp4 · QR frames intact",
+      "revealedBadge": "Revealed in app",
+      "tryLabel": "Try a short note",
+      "play": "Auto-play",
+      "pause": "Pause",
+      "anchorKicker": "Original-file workflow",
+      "anchorTitle": "Simple on the surface. Reliable when shared intact.",
+      "anchorBody": "No account or server relay. Your note lives inside the QR frames of the exported video file, ready to be imported on iPhone, iPad, or Mac.",
+      "anchorAction": "Read the help guide",
+      "featuresKicker": "Built-in craft",
+      "usesKicker": "Everyday moments",
+      "faqKicker": "Good to know",
+      "faqLead": "Answers about formats, file sharing, and what stays on your device."
+    }
   },
   "zh-Hans": {
     "nav": [
@@ -121,7 +149,35 @@
     ],
     "faqTitle": "发出第一封密信之前",
     "ctaTitle": "让下一句留言，有一点不同。",
-    "ctaLead": "从几句话开始，把惊喜留给打开的那一刻。"
+    "ctaLead": "从几句话开始，把惊喜留给打开的那一刻。",
+    "demo": {
+      "kicker": "交互式流程演示",
+      "coverTitle": "给你留了一句悄悄话",
+      "coverSubtitle": "等安静下来再打开",
+      "coverFoot": "用视频密信把它显示出来",
+      "landscape": "横版",
+      "portrait": "竖版",
+      "stages": [
+        "封面",
+        "二维码视频",
+        "还原"
+      ],
+      "qrHint": "用 iPhone 或 iPad 扫码下载",
+      "backToTop": "回到顶部",
+      "fileNote": "原始 .mp4 文件 · 保留完整二维码帧",
+      "revealedBadge": "已在 App 中还原",
+      "tryLabel": "输入一句留言试试",
+      "play": "自动演示",
+      "pause": "暂停",
+      "anchorKicker": "原文件传输方式",
+      "anchorTitle": "外表安静自然，发原文件就能完整还原。",
+      "anchorBody": "无需注册账号，也不用中转服务器。文字保存在导出视频的二维码帧中，在 iPhone、iPad 或 Mac 上导入即可还原。",
+      "anchorAction": "查看使用帮助",
+      "featuresKicker": "核心能力",
+      "usesKicker": "适合这些时刻",
+      "faqKicker": "常见问题",
+      "faqLead": "关于分享原文件、还原方式与隐私保护的常见疑问。"
+    }
   },
   "zh-Hant": {
     "nav": [
@@ -183,7 +239,35 @@
     ],
     "faqTitle": "傳出第一封密信之前",
     "ctaTitle": "讓下一句留言，有一點不同。",
-    "ctaLead": "從幾句話開始，把驚喜留給開啟的那一刻。"
+    "ctaLead": "從幾句話開始，把驚喜留給開啟的那一刻。",
+    "demo": {
+      "kicker": "互動式流程演示",
+      "coverTitle": "給你留了一句悄悄話",
+      "coverSubtitle": "等安靜下來再打開",
+      "coverFoot": "用視頻密信把它顯示出來",
+      "landscape": "橫向",
+      "portrait": "直向",
+      "stages": [
+        "封面",
+        "QR 影片",
+        "還原"
+      ],
+      "qrHint": "用 iPhone 或 iPad 掃碼下載",
+      "backToTop": "回到頂部",
+      "fileNote": "原始 .mp4 檔案 · 保留完整 QR 影格",
+      "revealedBadge": "已在 App 中還原",
+      "tryLabel": "輸入一句留言試試",
+      "play": "自動演示",
+      "pause": "暫停",
+      "anchorKicker": "原始檔案流程",
+      "anchorTitle": "外表安靜自然，傳送原檔就能完整還原。",
+      "anchorBody": "無需註冊帳號，也不必中繼伺服器。文字保存在匯出影片的 QR 影格中，在 iPhone、iPad 或 Mac 上匯入即可還原。",
+      "anchorAction": "查看使用說明",
+      "featuresKicker": "核心功能",
+      "usesKicker": "適合這些時刻",
+      "faqKicker": "常見問題",
+      "faqLead": "關於傳送原始檔案、還原方式與隱私保護的常見疑問。"
+    }
   },
   "de-DE": {
     "nav": [
@@ -245,7 +329,35 @@
     ],
     "faqTitle": "Vor deiner ersten Nachricht",
     "ctaTitle": "Gib deiner nächsten Nachricht etwas Besonderes.",
-    "ctaLead": "Beginne mit ein paar Worten. Der Rest ist eine kleine Überraschung."
+    "ctaLead": "Beginne mit ein paar Worten. Der Rest ist eine kleine Überraschung.",
+    "demo": {
+      "kicker": "Interaktive Vorschau",
+      "coverTitle": "Eine leise Notiz wartet",
+      "coverSubtitle": "Öffnen, wenn der Moment passt",
+      "coverFoot": "Mit Secret Video Message enthüllen",
+      "landscape": "Querformat",
+      "portrait": "Hochformat",
+      "stages": [
+        "Cover",
+        "QR-Video",
+        "Enthüllen"
+      ],
+      "qrHint": "Mit iPhone oder iPad scannen",
+      "backToTop": "Nach oben",
+      "fileNote": "Original-.mp4 · QR-Bilder unverändert",
+      "revealedBadge": "In der App enthüllt",
+      "tryLabel": "Kurze Notiz testen",
+      "play": "Abspielen",
+      "pause": "Pause",
+      "anchorKicker": "Originaldatei-Workflow",
+      "anchorTitle": "Schlicht nach außen. Zuverlässig als Originaldatei.",
+      "anchorBody": "Kein Konto und kein Server dazwischen. Deine Notiz steckt in den QR-Bildern der exportierten Videodatei für iPhone, iPad und Mac.",
+      "anchorAction": "Zur Hilfeseite",
+      "featuresKicker": "Durchdachtes Design",
+      "usesKicker": "Typische Momente",
+      "faqKicker": "Gut zu wissen",
+      "faqLead": "Antworten zu Originaldateien, Wiedergabe und Datenschutz."
+    }
   },
   "es-ES": {
     "nav": [
@@ -307,7 +419,35 @@
     ],
     "faqTitle": "Antes de enviar tu primera nota",
     "ctaTitle": "Haz que tu próximo mensaje sea diferente.",
-    "ctaLead": "Empieza con unas palabras. Deja el resto para la sorpresa."
+    "ctaLead": "Empieza con unas palabras. Deja el resto para la sorpresa.",
+    "demo": {
+      "kicker": "Demostración interactiva",
+      "coverTitle": "Una nota tranquila espera",
+      "coverSubtitle": "Ábrela cuando llegue el momento",
+      "coverFoot": "Revélalo con Secret Video Message",
+      "landscape": "Horizontal",
+      "portrait": "Vertical",
+      "stages": [
+        "Portada",
+        "Vídeo QR",
+        "Revelar"
+      ],
+      "qrHint": "Escanea con iPhone o iPad",
+      "backToTop": "Volver arriba",
+      "fileNote": ".mp4 original · Fotogramas QR intactos",
+      "revealedBadge": "Revelado en la app",
+      "tryLabel": "Prueba una nota corta",
+      "play": "Reproducir",
+      "pause": "Pausa",
+      "anchorKicker": "Envío del archivo original",
+      "anchorTitle": "Sencillo por fuera. Fiable al compartir el original.",
+      "anchorBody": "Sin cuentas ni servidores intermedios. Tu nota vive en los fotogramas QR del archivo exportado, listo para importar en iPhone, iPad o Mac.",
+      "anchorAction": "Leer la guía de ayuda",
+      "featuresKicker": "Detalles clave",
+      "usesKicker": "Momentos ideales",
+      "faqKicker": "Conviene saber",
+      "faqLead": "Respuestas sobre el archivo original, la lectura y la privacidad."
+    }
   },
   "ru": {
     "nav": [
@@ -369,7 +509,35 @@
     ],
     "faqTitle": "Перед первой запиской",
     "ctaTitle": "Пусть следующее сообщение будет особенным.",
-    "ctaLead": "Начните с нескольких слов. Остальное станет сюрпризом."
+    "ctaLead": "Начните с нескольких слов. Остальное станет сюрпризом.",
+    "demo": {
+      "kicker": "Интерактивный обзор",
+      "coverTitle": "Тихая записка ждёт",
+      "coverSubtitle": "Откройте, когда момент подойдёт",
+      "coverFoot": "Откройте в Secret Video Message",
+      "landscape": "Альбомный",
+      "portrait": "Портретный",
+      "stages": [
+        "Обложка",
+        "QR-видео",
+        "Раскрытие"
+      ],
+      "qrHint": "Отсканируйте на iPhone или iPad",
+      "backToTop": "Наверх",
+      "fileNote": "Исходный .mp4 · QR-кадры сохранены",
+      "revealedBadge": "Раскрыто в приложении",
+      "tryLabel": "Попробуйте короткую записку",
+      "play": "Автопоказ",
+      "pause": "Пауза",
+      "anchorKicker": "Исходный видеофайл",
+      "anchorTitle": "Просто снаружи. Надёжно при отправке оригинала.",
+      "anchorBody": "Без учётной записи и серверов. Записка хранится в QR-кадрах экспортированного файла и открывается на iPhone, iPad и Mac.",
+      "anchorAction": "Открыть справку",
+      "featuresKicker": "Возможности",
+      "usesKicker": "Поводы для записки",
+      "faqKicker": "Важные детали",
+      "faqLead": "Ответы об отправке оригинала, чтении и приватности."
+    }
   },
   "ar": {
     "nav": [
@@ -431,7 +599,35 @@
     ],
     "faqTitle": "قبل أن ترسل ملاحظتك الأولى",
     "ctaTitle": "اجعل رسالتك القادمة مختلفة قليلاً.",
-    "ctaLead": "ابدأ بكلمات قليلة، واترك الباقي للحظة الاكتشاف."
+    "ctaLead": "ابدأ بكلمات قليلة، واترك الباقي للحظة الاكتشاف.",
+    "demo": {
+      "kicker": "عرض تفاعلي للخطوات",
+      "coverTitle": "ملاحظة هادئة تنتظر",
+      "coverSubtitle": "افتحها عندما يحين الوقت",
+      "coverFoot": "اكشفها مع Secret Video Message",
+      "landscape": "أفقي",
+      "portrait": "طولي",
+      "stages": [
+        "الغلاف",
+        "فيديو QR",
+        "الكشف"
+      ],
+      "qrHint": "امسح عبر iPhone أو iPad",
+      "backToTop": "العودة للأعلى",
+      "fileNote": "ملف .mp4 أصلي · إطارات QR سليمة",
+      "revealedBadge": "تم الكشف داخل التطبيق",
+      "tryLabel": "جرّب كتابة ملاحظة قصيرة",
+      "play": "تشغيل تلقائي",
+      "pause": "إيقاف مؤقت",
+      "anchorKicker": "مشاركة الملف الأصلي",
+      "anchorTitle": "بسيط في ظاهره. موثوق عند إرسال الملف الأصلي.",
+      "anchorBody": "دون حساب أو خادم وسيط. تعيش ملاحظتك داخل إطارات QR في ملف الفيديو المُصدَّر وجاهزة للاستيراد على iPhone وiPad وMac.",
+      "anchorAction": "اقرأ دليل المساعدة",
+      "featuresKicker": "المزايا الأساسية",
+      "usesKicker": "لحظات مناسبة",
+      "faqKicker": "معلومات مهمة",
+      "faqLead": "إجابات حول مشاركة الملف الأصلي وطريقة الكشف والخصوصية."
+    }
   },
   "hi": {
     "nav": [
@@ -493,6 +689,34 @@
     ],
     "faqTitle": "पहला नोट भेजने से पहले",
     "ctaTitle": "अपने अगले संदेश को थोड़ा अलग बनाएँ।",
-    "ctaLead": "कुछ शब्दों से शुरुआत करें। बाकी खुशी खुलने के पल के लिए छोड़ दें।"
+    "ctaLead": "कुछ शब्दों से शुरुआत करें। बाकी खुशी खुलने के पल के लिए छोड़ दें।",
+    "demo": {
+      "kicker": "इंटरैक्टिव डेमो",
+      "coverTitle": "एक शांत नोट इंतज़ार कर रहा है",
+      "coverSubtitle": "सही पल आने पर खोलें",
+      "coverFoot": "Secret Video Message में इसे खोलें",
+      "landscape": "लैंडस्केप",
+      "portrait": "पोर्ट्रेट",
+      "stages": [
+        "कवर",
+        "QR वीडियो",
+        "पढ़ें"
+      ],
+      "qrHint": "iPhone या iPad से स्कैन करें",
+      "backToTop": "ऊपर जाएँ",
+      "fileNote": "मूल .mp4 फ़ाइल · QR फ़्रेम सुरक्षित",
+      "revealedBadge": "ऐप में पढ़ा गया",
+      "tryLabel": "छोटा नोट लिखकर देखें",
+      "play": "ऑटो-प्ले",
+      "pause": "रोकें",
+      "anchorKicker": "मूल फ़ाइल वर्कफ़्लो",
+      "anchorTitle": "बाहर से सरल। मूल फ़ाइल भेजने पर भरोसेमंद।",
+      "anchorBody": "कोई अकाउंट या सर्वर नहीं। आपका नोट एक्सपोर्ट किए गए वीडियो की QR फ़्रेम में रहता है और iPhone, iPad या Mac पर इम्पोर्ट होकर खुलता है।",
+      "anchorAction": "मदद गाइड पढ़ें",
+      "featuresKicker": "मुख्य सुविधाएँ",
+      "usesKicker": "खास पल",
+      "faqKicker": "जरूरी बातें",
+      "faqLead": "मूल फ़ाइल शेयर करने, संदेश खोलने और गोपनीयता से जुड़े सवाल।"
+    }
   }
 }
