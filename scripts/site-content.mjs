@@ -35,7 +35,7 @@ export function structuredData({ locale, file, title, description, copy, product
     { '@type': 'ListItem', position: 2, name: title, item: url }
   ] });
   if (isHome) {
-    graph.push({ '@type': 'SoftwareApplication', '@id': appId, name: metadata.name, alternateName: 'QR Video Creator & Reader', identifier: '6504264474', applicationCategory: 'MultimediaApplication', operatingSystem: 'iOS, iPadOS, macOS', inLanguage: languageTags[locale], url: home, description, image: `${domain}/favicon/android-chrome-512x512.png`, downloadUrl: 'https://apps.apple.com/app/id6504264474', sameAs: 'https://apps.apple.com/app/id6504264474', featureList: metadata.sections.map(([, body]) => body) });
+    graph.push({ '@type': 'SoftwareApplication', '@id': appId, name: metadata.name, alternateName: 'QR Video Creator & Reader', identifier: '6504264474', applicationCategory: 'MultimediaApplication', operatingSystem: 'iOS, iPadOS, macOS, Android', inLanguage: languageTags[locale], url: home, description, image: `${domain}/favicon/android-chrome-512x512.png`, downloadUrl: 'https://apps.apple.com/app/id6504264474', sameAs: 'https://apps.apple.com/app/id6504264474', featureList: metadata.sections.map(([, body]) => body) });
     graph.push({ '@type': 'WebSite', '@id': `${domain}/#website`, name: metadata.name, url: domain + '/', inLanguage: Object.values(languageTags) });
     graph[0].isPartOf = { '@id': `${domain}/#website` };
   }
